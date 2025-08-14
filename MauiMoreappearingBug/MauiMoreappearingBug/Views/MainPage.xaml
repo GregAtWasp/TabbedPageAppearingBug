@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<TabbedPage
+    x:Class="MauiMoreappearingBug.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:controls="clr-namespace:MauiMoreappearingBug.Views">
+
+    <controls:Page1 />
+    <controls:Page2 />
+    <controls:Page3 />
+    <controls:Page4 />
+    <controls:Page5 />
+    <controls:Page6 />
+    <controls:Page7 />
+    <controls:Page8 />
+    <controls:Page9 />
+    <controls:Page10 />
+
+</TabbedPage>
